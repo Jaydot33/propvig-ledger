@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-22",
+  "locked_at": "2026-12-23T02:10:44",
+  "content_hash": "25af593d27d391dbc254cc91794fde7ea4427988ce8a63419efa71b8a03923ec",
+  "prev_hash": "4cb8949dbba582b2b66150fcde8299120052022d87dcc74098fa4928f887092c",
+  "chain_hash": "b0eea7308126353c36355ae845e23d9b1a94c0dac8ec44831ddb7b9bfcbdc074",
+  "content": {
+    "date": "2026-12-22",
+    "lanes": {
+      "f5": [],
+      "sharp": [],
+      "hr": [],
+      "nrfi": [],
+      "totals": [],
+      "sweet": [],
+      "ppslip": []
+    },
+    "priced_ledger": [],
+    "summary": {
+      "f5": "0-0",
+      "sharp": "0-0",
+      "hr": "0-0",
+      "nrfi": "0-0",
+      "totals": "0-0",
+      "sweet": "0-0",
+      "ppslip": "0-0"
+    }
+  }
+}
